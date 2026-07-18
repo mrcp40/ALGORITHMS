@@ -106,7 +106,7 @@ public:
 	}
 
 	//重新设定vector的大小
-	void Resize(std::size_t size, const T* initialValue = T())
+	void Resize(std::size_t size, const T& initialValue = T())
 	{
 		if (size == mSize)
 		{

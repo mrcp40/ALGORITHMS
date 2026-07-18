@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.37411.7 d17.14
+VisualStudioVersion = 17.14.37411.7
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CustomLib", "CustomLib\CustomLib.vcxproj", "{A9E8F54D-FC43-4846-B8A3-6A7DE70CECAF}"
 EndProject
@@ -12,6 +12,8 @@ EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Assignment", "Assignment", "{E7E83172-E2B5-4274-ABDF-9952036212E4}"
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Arrays&Vectors", "Arrays&Vectors\Arrays&Vectors.vcxproj", "{AE760F67-A59D-4917-9EAB-E6307E57D69B}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Assignment1", "Assignment1\Assignment1.vcxproj", "{277C5AD1-F51E-4CDD-A2E8-D7F805B30131}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -37,6 +39,14 @@ Global
 		{AE760F67-A59D-4917-9EAB-E6307E57D69B}.Release|x64.Build.0 = Release|x64
 		{AE760F67-A59D-4917-9EAB-E6307E57D69B}.Release|x86.ActiveCfg = Release|Win32
 		{AE760F67-A59D-4917-9EAB-E6307E57D69B}.Release|x86.Build.0 = Release|Win32
+		{277C5AD1-F51E-4CDD-A2E8-D7F805B30131}.Debug|x64.ActiveCfg = Debug|x64
+		{277C5AD1-F51E-4CDD-A2E8-D7F805B30131}.Debug|x64.Build.0 = Debug|x64
+		{277C5AD1-F51E-4CDD-A2E8-D7F805B30131}.Debug|x86.ActiveCfg = Debug|Win32
+		{277C5AD1-F51E-4CDD-A2E8-D7F805B30131}.Debug|x86.Build.0 = Debug|Win32
+		{277C5AD1-F51E-4CDD-A2E8-D7F805B30131}.Release|x64.ActiveCfg = Release|x64
+		{277C5AD1-F51E-4CDD-A2E8-D7F805B30131}.Release|x64.Build.0 = Release|x64
+		{277C5AD1-F51E-4CDD-A2E8-D7F805B30131}.Release|x86.ActiveCfg = Release|Win32
+		{277C5AD1-F51E-4CDD-A2E8-D7F805B30131}.Release|x86.Build.0 = Release|Win32
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -44,6 +54,7 @@ Global
 	GlobalSection(NestedProjects) = preSolution
 		{A9E8F54D-FC43-4846-B8A3-6A7DE70CECAF} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 		{AE760F67-A59D-4917-9EAB-E6307E57D69B} = {A3602254-80F9-44B8-B1C4-B87EC714A5D9}
+		{277C5AD1-F51E-4CDD-A2E8-D7F805B30131} = {E7E83172-E2B5-4274-ABDF-9952036212E4}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {31C92143-E664-4AB2-A555-BC6DF62A48F0}
