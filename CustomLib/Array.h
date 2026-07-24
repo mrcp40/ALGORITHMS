@@ -2,6 +2,7 @@
 
 #include<cstddef>
 #include<utility>
+#include<ContainerIterator.h>
 
 template<typename T, std::size_t N>
 class Array
@@ -75,7 +76,7 @@ public:
 		return N;
 	}
 	//获取数组中的数据
-	T* Data() 
+	T* Data()
 	{
 		return mValues;
 	}
@@ -92,6 +93,13 @@ public:
 	{
 		return mValues[index];
 	}
+	using Iterator = ContainerIterator<T>;
+	using Const_Iterator = ContainerIterator<const T>;
+	Iterator Begin() { return Iterator(mValues); }
+	Iterator End() { return Iterator(mValues + N); }
+	Const_Iterator Begin()const { return Const_Iterator(mValues); }
+	Const_Iterator End()const { return Const_Iterator(mValues + N); }
+
 private:
 	//T是选择的数据类型
 	//指针指向这个数组所在的内存位置

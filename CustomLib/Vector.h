@@ -2,6 +2,7 @@
 #include<cstddef>
 #include<utility>
 #include<cassert>
+#include"ContainerIterator.h"
 
 template<typename T>
 class Vector
@@ -174,6 +175,13 @@ public:
 		assert(index < mSize, "index out of range");
 		return mValues[index];
 	}
+
+	using Iterator = ContainerIterator<T>;
+	using Const_Iterator = ContainerIterator<const T>;
+	Iterator Begin() { return Iterator(mValues); }
+	Iterator End() { return Iterator(mValues + mSize); }
+	Const_Iterator Begin()const { return Const_Iterator(mValues); }
+	Const_Iterator End()const { return Const_Iterator(mValues + mSize); }
 
 private:
 	T* mValues = nullptr;
