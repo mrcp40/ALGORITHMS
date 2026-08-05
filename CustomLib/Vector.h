@@ -158,6 +158,16 @@ public:
 		++mSize;
 	}
 
+	void PopFront()
+	{
+		mValues[0].~T();
+		for (std::size_t i = 0; i < mSize - 1; ++i)
+		{
+			mValues[i] = mValues[i + 1];
+		}
+		PopBack();
+	}
+
 	void PopBack()
 	{
 		assert(mSize > 0, "No element in the vector");
@@ -184,6 +194,9 @@ public:
 	Const_Iterator End()const { return Const_Iterator(mValues + mSize); }
 
 private:
+	
+	
+
 	T* mValues = nullptr;
 	std::size_t mCapacity = 0;  //最大容量
 	std::size_t mSize = 0;      //当前容量(mSzie < mCapacity)
