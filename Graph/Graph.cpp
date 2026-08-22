@@ -151,7 +151,7 @@ struct Tile
 	int y = 0;
 
 	bool isInPath = false;
-	void Draw()
+	 void Draw() const 
 	{
 		if (isInPath)
 		{
