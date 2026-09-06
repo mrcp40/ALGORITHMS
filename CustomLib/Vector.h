@@ -124,7 +124,7 @@ public:
 		{
 			std::size_t newCapacity = std::max(size, mCapacity * 2);
 			Reserve(newCapacity);
-			for (std::size_t i = size; i < mSize; ++i)
+			for (std::size_t i = mSize; i < size; ++i)
 			{
 				mValues[i] = initialValue;
 			}
