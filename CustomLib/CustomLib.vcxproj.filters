@@ -60,5 +60,8 @@
     <ClInclude Include="MSTGraphK.h">
       <Filter>头文件</Filter>
     </ClInclude>
+    <ClInclude Include="WeightedGraph.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
