@@ -41,6 +41,8 @@ Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "WeightedGraph", "WeightedGr
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Assignment7", "Assignment7\Assignment7.vcxproj", "{72C40670-F25E-44C5-AF1B-81AE5060A91E}"
 EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Assignment8", "Assignment8\Assignment8.vcxproj", "{B51A87F1-F364-44C7-A878-E0E432B900DC}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|x64 = Debug|x64
@@ -177,6 +179,14 @@ Global
 		{72C40670-F25E-44C5-AF1B-81AE5060A91E}.Release|x64.Build.0 = Release|x64
 		{72C40670-F25E-44C5-AF1B-81AE5060A91E}.Release|x86.ActiveCfg = Release|Win32
 		{72C40670-F25E-44C5-AF1B-81AE5060A91E}.Release|x86.Build.0 = Release|Win32
+		{B51A87F1-F364-44C7-A878-E0E432B900DC}.Debug|x64.ActiveCfg = Debug|x64
+		{B51A87F1-F364-44C7-A878-E0E432B900DC}.Debug|x64.Build.0 = Debug|x64
+		{B51A87F1-F364-44C7-A878-E0E432B900DC}.Debug|x86.ActiveCfg = Debug|Win32
+		{B51A87F1-F364-44C7-A878-E0E432B900DC}.Debug|x86.Build.0 = Debug|Win32
+		{B51A87F1-F364-44C7-A878-E0E432B900DC}.Release|x64.ActiveCfg = Release|x64
+		{B51A87F1-F364-44C7-A878-E0E432B900DC}.Release|x64.Build.0 = Release|x64
+		{B51A87F1-F364-44C7-A878-E0E432B900DC}.Release|x86.ActiveCfg = Release|Win32
+		{B51A87F1-F364-44C7-A878-E0E432B900DC}.Release|x86.Build.0 = Release|Win32
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -198,6 +208,7 @@ Global
 		{80B1A6D0-0383-4FA6-B19E-A2F693E86D20} = {A3602254-80F9-44B8-B1C4-B87EC714A5D9}
 		{CC1B525C-AA60-4FA1-8D36-5C8D2D9A2E01} = {A3602254-80F9-44B8-B1C4-B87EC714A5D9}
 		{72C40670-F25E-44C5-AF1B-81AE5060A91E} = {E7E83172-E2B5-4274-ABDF-9952036212E4}
+		{B51A87F1-F364-44C7-A878-E0E432B900DC} = {E7E83172-E2B5-4274-ABDF-9952036212E4}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {31C92143-E664-4AB2-A555-BC6DF62A48F0}
